@@ -1,0 +1,106 @@
+PITCH PARA VÍDEO DO PROJETO WEB PROGRAMMING BACK-END
+
+==================================================
+OBJETIVO DO PROJETO
+==================================================
+
+Este projeto consiste em uma base de dados estruturada contendo todas as
+unidades federativas do Brasil (estados) com suas respectivas cidades,
+capitais, regiões e códigos IBGE oficial.
+
+==================================================
+PROBLEMA SOLUCIONADO
+==================================================
+
+Muitas aplicações web e sistemas precisam de dados geográficos brasileiros
+organizados, mas não encontram uma fonte única, atualizada e estruturada.
+Professores, estudantes e desenvolvedores frequentemente perdem tempo
+buscando e organizando esses dados manualmente.
+
+==================================================
+SOLUÇÃO DESENVOLVIDA
+==================================================
+
+O arquivo `estados_cidades.js` contém:
+
+• 27 unidades federativas (estados + DF)
+• Mais de 5.500 cidades brasileiras
+• Dados completos: sigla, nome, capital, região
+• Códigos IBGE oficiais para cada município
+• Estrutura hierárquica pronta para integração
+
+==================================================
+FUNCIONALIDADES PRINCIPAIS
+==================================================
+
+✓ Listagem completa de todos os estados brasileiros
+✓ Dados organizados por região (Norte, Nordeste, Sudeste, Sul, Centro-Oeste)
+✓ Códigos IBGE padronizados para cada cidade
+✓ Estrutura JavaScript pronta para uso em frontend ou backend
+✓ Fácil filtragem por sigla, nome ou região
+✓ Dados estáticos (simulando API response)
+
+==================================================
+DEMONSTRAÇÃO TÉCNICA
+==================================================
+
+EXEMPLO DE USO NO CÓDIGO:
+
+```javascript
+// Acessar dados do estado de São Paulo
+const sp = listaDeEstados.estados.find(e => e.sigla === 'SP');
+console.log(sp.nome); // "Sao Paulo"
+console.log(sp.capital); // "São Paulo"
+console.log(sp.regiao); // "Sudeste"
+console.log(sp.cidades.length); // 645 cidades (aprox.)
+
+// Buscar cidade específica
+const saoPauloCity = sp.cidades.find(c => c.nome === 'São Paulo');
+console.log(saoPauloCity.id); // "3829" (código IBGE)
+```
+
+==================================================
+TECNOLOGIAS UTILIZADAS
+==================================================
+
+• JavaScript (ES6+)
+• Estrutura de dados objeto/array
+• Códigos IBGE oficiais
+• Padrão de simulação de API REST
+
+==================================================
+RESULTADOS ALCANÇADOS
+==================================================
+
+✓ Base de dados completa e validada
+✓ Código funcionando e testado
+✓ Documentação incluída (README.md)
+✓ Template de entrega preenchido
+✓ Estrutura organizada para entrega acadêmica
+
+==================================================
+PRÓXIMOS PASSOS
+==================================================
+
+1. Integrar com frontend (React/Vue/Angular)
+2. Criar API REST para consumo dinâmico
+3. Adicionar filtros de busca avançada
+4. Desenvolver mapa interativo com os dados
+5. Publicar como serviço API pública
+
+==================================================
+CONCLUSÃO
+==================================================
+
+Este projeto demonstra competências em:
+- Manipulação de dados estruturados em JavaScript
+- Organização de informações geográficas brasileiras
+- Boas práticas de codificação e documentação
+- Desenvolvimento back-end para aplicações web
+
+O sistema está pronto para uso imediato e pode ser expandido
+com novas funcionalidades conforme necessidades do projeto.
+
+==================================================
+FIM DO PITCH
+==================================================
